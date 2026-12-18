@@ -26,7 +26,7 @@
   <a href="https://numericalearth.github.io/NumericalEarthDocumentation/dev/">Documentation</a> |
   <a href="https://github.com/NumericalEarth/NumericalEarth.jl/tree/main/examples">Examples</a> |
   <a href="https://github.com/orgs/NumericalEarth/discussions">Discussions</a> |
-  <a href="https://join.slack.com/t/numericalearth/shared_invite/zt-3pwpvky4k-XX7RkgQgHLIUt~wtwGXN~Q">Slack</a>
+  <a href="https://tally.so/r/OQPdEg">Slack</a>
 </p>
 
 <hr>
@@ -102,4 +102,4 @@ Questions or ideas? Open a thread in our [Discussions](https://github.com/orgs/N
 
 ## Community
 
-Join the [NumericalEarth slack](https://join.slack.com/t/numericalearth/shared_invite/zt-3pwpvky4k-XX7RkgQgHLIUt~wtwGXN~Q) to connect with the NumericalEarth community!
+Join the [NumericalEarth slack](https://tally.so/r/OQPdEg) to connect with the NumericalEarth community!
