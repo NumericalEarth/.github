@@ -38,12 +38,10 @@ The NumericalEarth organization is anchored by an Earth system modeling package 
 Our core mission is to accelerate progress in Earth system modeling, utilizing a strategy that combines ground-breaking user interface design with
 algorithms and numerical strategies that maximize both GPU performance and accessibility to scientists.
 
+https://github.com/user-attachments/assets/c2e25cf1-3100-43af-9216-f4360b954cf4
+
 <p align="center">
-  <a href="https://github.com/NumericalEarth/.github/raw/main/profile/figures/coupled_one_third_degree.mp4">
-    <img src="figures/coupled_one_third_degree.png" alt="Coupled atmosphere-ocean-land simulation at 1/3 degree" width="100%" />
-  </a>
-  <br />
-  <em>Column water vapor (left), ocean surface speed and land skin temperature (right) in a coupled atmosphere-ocean-land simulation at 1/3 degree with Breeze, Oceananigans, and NumericalEarth (click for the animation)</em>
+  <em>Column water vapor (left), ocean surface speed and land skin temperature (right) in a coupled atmosphere-ocean-land simulation at 1/3 degree with Breeze, Oceananigans, and NumericalEarth</em>
 </p>
 
 <p align="center">
