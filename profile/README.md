@@ -39,9 +39,17 @@ Our core mission is to accelerate progress in Earth system modeling, utilizing a
 algorithms and numerical strategies that maximize both GPU performance and accessibility to scientists.
 
 <p align="center">
-  <img width="1920" height="1080" src="https://github.com/user-attachments/assets/448c5c86-aa6f-4e36-86ef-6463d14294b0" alt="Global ocean-sea ice simulation" width="80%" />
+  <a href="https://github.com/NumericalEarth/.github/raw/main/profile/figures/coupled_one_third_degree.mp4">
+    <img src="figures/coupled_one_third_degree.png" alt="Coupled atmosphere-ocean-land simulation at 1/3 degree" width="100%" />
+  </a>
   <br />
-  <em>Ocean surface speed and sea ice speed in a coupled ocean-sea ice simulation on a 1/6th degree tripolar grid (<a href="https://github.com/CliMA/Oceananigans.jl">Wagner et al. 2025</a>)</em>
+  <em>Column water vapor (left), ocean surface speed and land skin temperature (right) in a coupled atmosphere-ocean-land simulation at 1/3 degree with Breeze, Oceananigans, and NumericalEarth (click for the animation)</em>
+</p>
+
+<p align="center">
+  <img src="figures/global_simulation_twelfth_degree.png" alt="Global ocean-sea ice simulation at 1/12 degree" width="100%" />
+  <br />
+  <em>Ocean surface speed and sea ice speed in a coupled ocean-sea ice simulation on a 1/12th degree tripolar grid (<a href="https://github.com/CliMA/Oceananigans.jl">Wagner et al. 2025</a>)</em>
 </p>
 
 <p align="center">
